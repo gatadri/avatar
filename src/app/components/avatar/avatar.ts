@@ -13,10 +13,11 @@ colorFondo = signal<string>('#3498db');
 tamano = signal<number>(150);
 tieneLentes = signal<boolean>(false);
 tipoExpresion = signal<number>(1);
+nombreAvatar = signal<string>('Mi Avatar');
 
 cambiarColor(event: Event): void {
   const input = event.target as HTMLInputElement;
-  this.tamano.set(parseInt(input.value));
+  this.colorFondo.set(input.value);
 }
 
 cambiarTamano(event: Event): void {
@@ -30,6 +31,11 @@ toggleLentes(): void {
 
 setExpresion(tipo: number): void {
   this.tipoExpresion.set(tipo);
+}
+
+guardarNombre(event: Event): void {
+  const input = event.target as HTMLInputElement;
+  this.nombreAvatar.set(input.value);
 }
 
 }

@@ -1,0 +1,185 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  gap: 20px;
+}
+
+.nombre-section {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+
+  input {
+    padding: 8px 12px;
+    border: 2px solid #3498db;
+    border-radius: 5px;
+    font-size: 14px;
+  }
+}
+
+h3 {
+  margin: 10px 0;
+  color: #2c3e50;
+  font-size: 24px;
+}
+
+.canvas-avatar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.cuerpo {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 3px solid #2c3e50;
+  transition: all 0.3s ease;
+}
+
+.ojos {
+  position: relative;
+  display: flex;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.ojo {
+  width: 20px;
+  height: 20px;
+  background-color: #2c3e50;
+  border-radius: 50%;
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background-color: white;
+    border-radius: 50%;
+    top: 4px;
+    left: 4px;
+  }
+}
+
+.lentes {
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 30px;
+  border: 3px solid #34495e;
+  border-radius: 5px;
+  display: flex;
+  gap: 10px;
+
+  &::before,
+  &::after {
+    content: '';
+    width: 28px;
+    height: 28px;
+    border: 3px solid #34495e;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+  }
+
+  &::before {
+    margin-left: 5px;
+  }
+}
+
+.boca {
+  margin-top: 10px;
+}
+
+.feliz {
+  width: 40px;
+  height: 20px;
+  border: 3px solid #2c3e50;
+  border-top: none;
+  border-radius: 0 0 40px 40px;
+}
+
+.sorpresa {
+  width: 25px;
+  height: 25px;
+  border: 3px solid #2c3e50;
+  border-radius: 50%;
+  background-color: #2c3e50;
+}
+
+.serio {
+  width: 40px;
+  height: 3px;
+  background-color: #2c3e50;
+}
+
+.controlers {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  flex-wrap: wrap;
+
+  label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 14px;
+    color: #2c3e50;
+  }
+
+  input[type="color"] {
+    width: 60px;
+    height: 40px;
+    border: 2px solid #3498db;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  input[type="range"] {
+    width: 150px;
+    cursor: pointer;
+  }
+
+  button {
+    padding: 10px 15px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+
+    &:hover {
+      background-color: #2980b9;
+    }
+  }
+}
+
+.expresiones {
+  display: flex;
+  gap: 10px;
+
+  button {
+    padding: 10px 20px;
+    background-color: #2ecc71;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+
+    &:hover {
+      background-color: #27ae60;
+    }
+  }
+}

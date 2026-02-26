@@ -1,10 +1,17 @@
 <div class="container">
     <h2>Avatar</h2>
+    
+    <div class="nombre-section">
+        <label>Nombre del Avatar:</label>
+        <input type="text" [value]="nombreAvatar()" (change)="guardarNombre($event)" placeholder="Escribe un nombre">
+    </div>
+    
+    <h3 [style.color]="colorFondo()">{{ nombreAvatar() }}</h3>
     <div class="canvas-avatar">
-        <div class= "cuerpo">
+        <div class="cuerpo"
             [style.background-color]="colorFondo()"
             [style.width.px]="tamano()"
-            [style.height.px]="tamano()"
+            [style.height.px]="tamano()">
             <div class="ojos">
                 <div class="ojo"></div>
                 <div class="ojo"></div>
