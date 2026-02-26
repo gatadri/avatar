@@ -14,6 +14,7 @@ tamano = signal<number>(150);
 tieneLentes = signal<boolean>(false);
 tipoExpresion = signal<number>(1);
 nombreAvatar = signal<string>('Mi Avatar');
+estaGirando = signal<boolean>(false);
 
 cambiarColor(event: Event): void {
   const input = event.target as HTMLInputElement;
@@ -36,6 +37,10 @@ setExpresion(tipo: number): void {
 guardarNombre(event: Event): void {
   const input = event.target as HTMLInputElement;
   this.nombreAvatar.set(input.value);
+}
+
+toggleGiro(): void {
+  this.estaGirando.update(flag => !flag);
 }
 
 }

@@ -9,6 +9,7 @@
     <h3 [style.color]="colorFondo()">{{ nombreAvatar() }}</h3>
     <div class="canvas-avatar">
         <div class="cuerpo"
+            [class.girando]="estaGirando()"
             [style.background-color]="colorFondo()"
             [style.width.px]="tamano()"
             [style.height.px]="tamano()">
@@ -37,7 +38,10 @@
             <input type="range" min="100" max="300" [value]="tamano()" (input)="cambiarTamano($event)">
         </label>
         <button (click)="toggleLentes()">
-            {{ tieneLentes() ? 'Quitar Lentes' : 'Poner Lentes' }} (Boolean)
+            {{ tieneLentes() ? 'Quitar Lentes' : 'Poner Lentes' }} 
+        </button>
+        <button (click)="toggleGiro()">
+            {{ estaGirando() ? 'Detener' : 'Girar' }}
         </button>
     </div>
     <div class="expresiones">
